@@ -1,0 +1,41 @@
+id,bucket,overflow,clearance_px,protrusion_px,font_size,lines,text
+b01,fit_clear,0,32.6,0.0,19,3,Wait... you knew about this the whole time?
+b02,over_clear,1,0.0,75.5,44,2,Don't touch that!
+b03,fit_tight,0,2.0,0.0,20,4,I said I'm fine. Can we just go home now?
+b04,fit_tight,0,4.1,0.0,24,3,"This is the last time I'm covering for you, okay?"
+b05,fit_tight,0,2.8,0.0,19,3,Huh? Since when do you two know each other?
+b06,fit_tight,0,4.2,0.0,25,1,Run!
+b07,over_clear,1,0.0,93.6,30,7,"If we miss this train, we're stuck here until morning."
+b08,over_subtle,1,0.0,9.8,21,2,You call that a plan? That's barely a sentence.
+b09,fit_clear,0,29.0,0.0,24,3,I'm not crying. It's just the wind.
+b10,fit_tight,0,5.1,0.0,20,2,"Hold on, let me check the map one more time."
+b11,over_clear,1,0.0,48.7,24,5,Nobody leaves this room until we find the key.
+b12,fit_clear,0,22.5,0.0,27,4,Seriously? You ate the whole cake by yourself?
+b13,over_subtle,1,0.0,7.8,41,2,Thank you. I mean it.
+b14,fit_tight,0,2.0,0.0,25,6,We have exactly three minutes before the guards come back.
+b15,over_clear,1,0.0,142.4,53,4,Why is everyone staring at me like that?
+b16,fit_tight,0,5.4,0.0,43,3,Fine. You win this round.
+b17,over_subtle,1,0.0,8.9,22,5,I didn't sign up for monsters when I joined this club!
+b18,over_clear,1,0.0,32.2,31,5,"Keep your voice down, she's finally asleep."
+b19,over_subtle,1,0.0,9.4,24,3,That's not what I meant and you know it.
+b20,over_subtle,1,0.0,10.0,44,3,"Okay, nobody panic."
+b21,fit_tight,0,3.6,0.0,18,3,The door was locked from the inside. How did he get out?
+b22,over_clear,1,0.0,51.4,26,4,Are you still mad about yesterday?
+b23,fit_clear,0,19.7,0.0,23,3,Give it back! That belongs to my grandmother!
+b24,over_subtle,1,0.0,8.1,25,3,Let's just say I owe you one.
+b25,over_clear,1,0.0,159.4,48,6,"I'll explain everything later, I promise. Just trust me for now."
+b26,fit_tight,0,2.8,0.0,20,3,Who taught you to fight like that?
+b27,fit_clear,0,13.5,0.0,21,2,Stop! You're going to break it!
+b28,fit_clear,0,22.6,0.0,25,3,"If this works, I'm buying dinner for everyone."
+b29,over_clear,1,0.0,53.9,38,6,"Is it just me, or is it getting colder in here?"
+b30,fit_tight,0,5.0,0.0,18,3,You really came all this way just to say that?
+b31,over_subtle,1,0.0,3.6,34,1,Not again...
+b32,over_clear,1,0.0,69.4,40,5,I've read this book a hundred times and I still cry at the end.
+b33,over_subtle,1,0.0,5.1,19,2,Tell them I'll be there in five minutes.
+b34,fit_clear,0,26.1,0.0,27,4,What do you mean the bridge is gone?
+b35,over_clear,1,0.0,118.7,54,4,Look out behind you!
+b36,fit_clear,0,14.1,0.0,22,3,Some things are better left unsaid.
+b37,fit_clear,0,13.9,0.0,21,2,I can't believe you remembered my birthday.
+b38,over_subtle,1,0.0,9.8,29,4,Pack your bags. We leave at dawn.
+b39,fit_clear,0,13.6,0.0,25,4,So this is where you've been hiding all week.
+b40,over_subtle,1,0.0,6.7,19,5,Promise me you won't tell anyone about tonight.
