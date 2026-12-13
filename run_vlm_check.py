@@ -26,7 +26,7 @@ SCHEMA = {
     "properties": {"overflow": {"type": "boolean"}},
     "required": ["overflow"],
 }
-OPTIONS = {"temperature": 0, "seed": 0, "num_predict": 256}
+OPTIONS = {"temperature": 0, "seed": 0, "num_predict": 2048}  # think: false를 따르지 않는 모델(Qwen3-VL)도 생각을 마치고 답하도록 넉넉히 둔다
 PREFERRED = ("gemma4", "qwen2.5vl", "qwen3-vl", "gemma3", "llava", "minicpm-v")
 
 
